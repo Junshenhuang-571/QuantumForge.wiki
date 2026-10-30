@@ -1,5 +1,3 @@
-# Architecture
-
 ## Overview
 
 QuantumForge is a Rust quantum simulation library with multiple backends:
