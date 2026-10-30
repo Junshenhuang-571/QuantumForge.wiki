@@ -1,5 +1,3 @@
-# GPU Acceleration
-
 ## Feature Flags
 
 | Flag | Backend | Use Case |
